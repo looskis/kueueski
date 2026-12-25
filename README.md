@@ -1,12 +1,14 @@
-<p align="center">
-  <img src="assets/kueueski-icon.png" alt="Kueueski logo" width="128" height="128">
-</p>
-
-# kueueski
+<h1>
+  <a name="kueueski"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/kueueski-compact.jpg">
+    <img src="docs/brand/kueueski.jpg" width="100%" alt="Kueueski — See what’s in the queue.">
+  </picture>
+</h1>
 
 `kueueski` is a small, script-friendly CLI for inspecting and operating
 [BullMQ](https://bullmq.io/) queues. It is written in Rust and uses the official
-native `bullmq-official` crate.
+native `bullmq-official` crate. [See usage examples](#usage).
 
 ## Install
 
